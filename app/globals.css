@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --indigo-dusk: #0B132B;
+  --marble-ivory: #F8F9FA;
+  --marigold: #FF9F1C;
+  --peacock-teal: #2EC4B6;
+  --sindoor-maroon: #9E2A2B;
+  --gold-leaf: #E0A96D;
+
+  --background: #0B132B;
+  --foreground: #F8F9FA;
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: var(--font-body), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Global focus indicator */
+*:focus-visible {
+  outline: 2px solid var(--marigold) !important;
+  outline-offset: 2px !important;
+}
+
+/* Stroke draw animation for RangoliMotif */
+@keyframes strokeDraw {
+  0% {
+    stroke-dashoffset: 600;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rangoli-path {
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  animation: strokeDraw 1.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.rangoli-spinner {
+  animation: spinSlow 12s linear infinite;
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .rangoli-path {
+    stroke-dashoffset: 0 !important;
+    animation: none !important;
+  }
+
+  .rangoli-spinner {
+    animation: none !important;
+  }
+}
+

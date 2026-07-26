@@ -1,0 +1,137 @@
+[
+  {
+    "id": "q1",
+    "imageId": "mughal_hero",
+    "crop": { "x": 50, "y": 20, "scale": 2.2 },
+    "question": "Which iconic white marble monument is pictured in this detail?",
+    "options": ["Taj Mahal", "Victoria Memorial", "Humayun's Tomb", "Bibi Ka Maqbara"],
+    "answerIndex": 0,
+    "funFact": "The Taj Mahal's marble color changes subtly throughout the day from pinkish at dawn to milky white in the evening and golden under moonlight."
+  },
+  {
+    "id": "q2",
+    "imageId": "rajasthan_supp_1",
+    "crop": { "x": 75, "y": 50, "scale": 2.5 },
+    "question": "Identify this famous honeycomb facade with 953 small windows.",
+    "options": ["City Palace Udaipur", "Hawa Mahal Jaipur", "Umaid Bhawan", "Chitrasala Fort"],
+    "answerIndex": 1,
+    "funFact": "Hawa Mahal was designed without any foundation—it rests on its curved 50-foot tall structure engineered to cool hot desert air."
+  },
+  {
+    "id": "q3",
+    "imageId": "gallery_golden_temple",
+    "crop": { "x": 50, "y": 40, "scale": 2.0 },
+    "question": "Which revered shrine is surrounded by the holy Amrit Sarovar pool?",
+    "options": ["Lotus Temple", "Golden Temple Amritsar", "Akshardham Temple", "Somnath Temple"],
+    "answerIndex": 1,
+    "funFact": "The Golden Temple operates the world's largest free community kitchen (Langar), serving over 100,000 free hot meals to visitors every single day."
+  },
+  {
+    "id": "q4",
+    "imageId": "quiz_charminar",
+    "crop": { "x": 50, "y": 30, "scale": 2.4 },
+    "question": "Name this 1591 landmark featuring four grand arches.",
+    "options": ["Gateway of India", "Charminar Hyderabad", "India Gate", "Buland Darwaza"],
+    "answerIndex": 1,
+    "funFact": "Charminar was built by Sultan Muhammad Quli Qutb Shah to commemorate the eradication of a deadly plague epidemic from the city."
+  },
+  {
+    "id": "q5",
+    "imageId": "ashoka_hero",
+    "crop": { "x": 50, "y": 30, "scale": 2.2 },
+    "question": "What ancient sculpture served as the model for India's National Emblem?",
+    "options": ["Lion Capital of Ashoka", "Rampurva Bull", "Didarganj Yakshi", "Mathura Buddha"],
+    "answerIndex": 0,
+    "funFact": "The Sarnath Lion Capital depicts four lions standing back to back, symbolizing power, courage, confidence, and pride."
+  },
+  {
+    "id": "q6",
+    "imageId": "colonial_hero",
+    "crop": { "x": 50, "y": 25, "scale": 2.1 },
+    "question": "Which grand white marble monument dominates Kolkata's skyline?",
+    "options": ["Marble Palace", "Victoria Memorial", "St. Paul's Cathedral", "Writers' Building"],
+    "answerIndex": 1,
+    "funFact": "Victoria Memorial was built using the exact same Makrana marble quarry in Rajasthan as the Taj Mahal."
+  },
+  {
+    "id": "q7",
+    "imageId": "gallery_hampi_chariot",
+    "crop": { "x": 50, "y": 50, "scale": 2.3 },
+    "question": "In which ancient UNESCO empire ruins is this Stone Chariot located?",
+    "options": ["Pattadakal", "Hampi Vijayanagara", "Mahabalipuram", "Badami"],
+    "answerIndex": 1,
+    "funFact": "Hampi's Stone Chariot is one of three famous stone chariots in India—the others being at Konark and Mahabalipuram."
+  },
+  {
+    "id": "q8",
+    "imageId": "quiz_qutub_minar",
+    "crop": { "x": 50, "y": 20, "scale": 2.5 },
+    "question": "What is the tallest brick minaret in the world?",
+    "options": ["Chand Minar", "Qutub Minar Delhi", "Jhulta Minar", "Kalyazin Minaret"],
+    "answerIndex": 1,
+    "funFact": "Qutub Minar stands 72.5 meters tall with 379 spiral steps leading to the top, decorated with intricate Arabic calligraphic inscriptions."
+  },
+  {
+    "id": "q9",
+    "imageId": "gallery_konark_sun",
+    "crop": { "x": 50, "y": 50, "scale": 2.4 },
+    "question": "Which Odisha temple is shaped as a giant 24-wheeled solar chariot?",
+    "options": ["Jagannath Temple Puri", "Konark Sun Temple", "Lingaraj Temple", "Rajarani Temple"],
+    "answerIndex": 1,
+    "funFact": "The spokes of Konark's sun wheels form a sundial that can calculate exact time down to minutes by observing the wheel's shadow."
+  },
+  {
+    "id": "q10",
+    "imageId": "gallery_pangong",
+    "crop": { "x": 50, "y": 50, "scale": 2.0 },
+    "question": "Which high-altitude Himalayan lake changes color between blue and green?",
+    "options": ["Dal Lake", "Pangong Tso Ladakh", "Tsomgo Lake", "Gurudongmar Lake"],
+    "answerIndex": 1,
+    "funFact": "Pangong Tso sits at over 14,000 feet and is 60% situated within Tibetan territory."
+  },
+  {
+    "id": "q11",
+    "imageId": "independence_supp_3",
+    "crop": { "x": 50, "y": 40, "scale": 2.2 },
+    "question": "Which 42-meter high memorial arch honors 84,000 Indian soldiers?",
+    "options": ["Gateway of India", "India Gate Delhi", "Amar Jawan Jyoti", "Teen Murti Bhavan"],
+    "answerIndex": 1,
+    "funFact": "The names of over 13,000 individual soldiers are inscribed onto the stone surfaces of India Gate."
+  },
+  {
+    "id": "q12",
+    "imageId": "gallery_living_root",
+    "crop": { "x": 50, "y": 50, "scale": 2.3 },
+    "question": "Which Meghalaya natural bridge is bio-engineered from living tree roots?",
+    "options": ["Living Root Bridge", "Bamboo Skywalk", "Cherrapunji Suspension", "Dawki Canopy"],
+    "answerIndex": 0,
+    "funFact": "Living root bridges take up to 15 years to grow strong enough to cross, but can survive for over 500 years."
+  },
+  {
+    "id": "q13",
+    "imageId": "gallery_kerala_backwaters",
+    "crop": { "x": 50, "y": 50, "scale": 2.1 },
+    "question": "What traditional wooden vessels navigate Kerala's backwater channels?",
+    "options": ["Shikara", "Kettuvallam Houseboat", "Uru Ship", "Catamaran"],
+    "answerIndex": 1,
+    "funFact": "Kettuvallam houseboats are constructed entirely without nails—coir ropes tie wooden planks together."
+  },
+  {
+    "id": "q14",
+    "imageId": "quiz_statue_unity",
+    "crop": { "x": 50, "y": 30, "scale": 2.5 },
+    "question": "What is the tallest statue in the world, standing at 182 meters?",
+    "options": ["Spring Temple Buddha", "Statue of Unity", "Statue of Liberty", "Christ the Redeemer"],
+    "answerIndex": 1,
+    "funFact": "The Statue of Unity honors Sardar Vallabhbhai Patel and is almost twice the height of the Statue of Liberty."
+  },
+  {
+    "id": "q15",
+    "imageId": "quiz_ellora_kailash",
+    "crop": { "x": 50, "y": 40, "scale": 2.3 },
+    "question": "Which monolithic temple at Ellora was carved top-down out of a single rock face?",
+    "options": ["Kailasa Temple Cave 16", "Badami Cave 3", "Elephanta Main Cave", "Udayagiri Cave"],
+    "answerIndex": 0,
+    "funFact": "Over 200,000 tonnes of basalt rock were excavated over 18 years to carve Kailasa Temple top-to-bottom."
+  }
+]

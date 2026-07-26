@@ -1,0 +1,154 @@
+{
+  "destination": "Kerala",
+  "bestTimeToVisit": "September to March (Pleasant backwater climate)",
+  "totalBudgetINR": 48000,
+  "days": [
+    {
+      "dayNumber": 1,
+      "theme": "Cochin Heritage & Chinese Fishing Nets",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Fort Kochi Heritage Walk",
+          "location": "Fort Kochi",
+          "notes": "Walk past St. Francis Church, Mattancherry Dutch Palace, and Jew Town antique shops."
+        },
+        {
+          "time": "afternoon",
+          "title": "Chinese Fishing Nets Sunset Watch",
+          "location": "Vasco da Gama Square",
+          "notes": "Observe cantilevered teak and bamboo fishing nets operated by local fishermen."
+        },
+        {
+          "time": "evening",
+          "title": "Kathakali Classical Dance Performance",
+          "location": "Kerala Kathakali Centre",
+          "notes": "Watch the 1-hour pre-show makeup routine followed by dramatic epic storytelling."
+        }
+      ],
+      "foodRecommendation": ["Kerala Fish Curry with Matta Rice", "Appam with Stew"],
+      "estimatedDayCostINR": 9500
+    },
+    {
+      "dayNumber": 2,
+      "theme": "Munnar Hill Station & Spice Gardens",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Drive to Munnar Hill Station",
+          "location": "Western Ghats Route",
+          "notes": "Stop by Cheeyappara and Valara waterfalls amidst lush tea slopes."
+        },
+        {
+          "time": "afternoon",
+          "title": "Tata Tea Museum & Plantation Walk",
+          "location": "Nallathanni Estate",
+          "notes": "Learn tea processing techniques and sample fresh Orthodox Black Tea."
+        },
+        {
+          "time": "evening",
+          "title": "Spice Plantation Guided Tour",
+          "location": "Kumily Road",
+          "notes": "Identify cardamom, black pepper, cinnamon, and vanilla plants in bio-farms."
+        }
+      ],
+      "foodRecommendation": ["Malabar Parotta with Beef or Mushroom Fry", "Cardamom Tea"],
+      "estimatedDayCostINR": 9000
+    },
+    {
+      "dayNumber": 3,
+      "theme": "Periyar Wildlife Sanctuary Sanctuary",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Periyar Lake Boat Safari",
+          "location": "Thekkady",
+          "notes": "Cruise Lake Periyar to spot wild elephant herds, sambar deer, and hornbills."
+        },
+        {
+          "time": "afternoon",
+          "title": "Bamboo Rafting & Jungle Trek",
+          "location": "Periyar Tiger Reserve",
+          "notes": "Guided eco-trek through evergreen tropical forests led by tribal rangers."
+        },
+        {
+          "time": "evening",
+          "title": "Kalaripayattu Martial Arts Show",
+          "location": "Kadathanadan Kalari Centre",
+          "notes": "Witness ancient Indian warrior martial arts performance with fire and swords."
+        }
+      ],
+      "foodRecommendation": ["Puttu and Kadala Curry", "Kappa with Fish Peera"],
+      "estimatedDayCostINR": 9800
+    },
+    {
+      "dayNumber": 4,
+      "theme": "Alleppey Houseboat Backwater Cruise",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Board Private Kettuvallam Houseboat",
+          "location": "Punnamada Jetty, Alleppey",
+          "notes": "Check in to luxury AC houseboat; glide past village palm fringed coconut groves."
+        },
+        {
+          "time": "afternoon",
+          "title": "Vembanad Lake & Village Canoeing",
+          "location": "Vembanad Lake",
+          "notes": "Take a narrow dugout canoe trip through quiet inner canal water paths."
+        },
+        {
+          "time": "evening",
+          "title": "Onboard Karimeen Dinner & Sunset",
+          "location": "Kuttanad Backwaters",
+          "notes": "Savor freshly cooked Pearl Spot fish fried in banana leaf as stars emerge."
+        }
+      ],
+      "foodRecommendation": ["Karimeen Pollichathu", "Fresh Tender Coconut Water"],
+      "estimatedDayCostINR": 11200
+    },
+    {
+      "dayNumber": 5,
+      "theme": "Marari Beach Relaxation & Ayur Veda",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Marari White Sand Beach Walk",
+          "location": "Mararikulam",
+          "notes": "Relax on quiet coconut-lined fisherman beaches away from commercial crowds."
+        },
+        {
+          "time": "afternoon",
+          "title": "Authentic Abhyanga Ayurvedic Massage",
+          "location": "Certified Ayurveda Resort",
+          "notes": "Rejuvenate with herbal oil body therapy administered by traditional practitioners."
+        },
+        {
+          "time": "evening",
+          "title": "Sunset Seafood Barbecue",
+          "location": "Marari Coast",
+          "notes": "Enjoy fresh grilled prawns and crabs while watching the Arabian Sea horizon."
+        }
+      ],
+      "foodRecommendation": ["Grilled Tiger Prawns", "Payasam Dessert"],
+      "estimatedDayCostINR": 8500
+    }
+  ],
+  "transportTips": [
+    "Hire a dedicated AC private car with driver for smooth hill station transfers between Kochi, Munnar, and Thekkady.",
+    "Ensure houseboats have overnight generator AC support for humid tropical nights."
+  ],
+  "stayRecommendations": [
+    {
+      "name": "Spice Village Thekkady CGH Earth",
+      "type": "Eco Luxury Resort",
+      "priceRangeINR": "₹ 11,000 - ₹ 16,000 / night"
+    },
+    {
+      "name": "Xandari Riverscapes Houseboats",
+      "type": "Luxury Backwater Cruise",
+      "priceRangeINR": "₹ 14,000 - ₹ 20,000 / night"
+    }
+  ],
+  "source": "cached"
+}

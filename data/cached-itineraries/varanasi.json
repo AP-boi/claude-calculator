@@ -1,0 +1,76 @@
+{
+  "destination": "Varanasi",
+  "bestTimeToVisit": "November to February (Pleasant Ganga river breeze)",
+  "totalBudgetINR": 12500,
+  "days": [
+    {
+      "dayNumber": 1,
+      "theme": "Sacred Ghats & Evening Ganga Aarti",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Kashi Vishwanath Temple Darshan",
+          "location": "Vishwanath Gali",
+          "notes": "Visit the golden spire temple dedicated to Lord Shiva via the newly developed corridor."
+        },
+        {
+          "time": "afternoon",
+          "title": "Heritage Alleyway & Silk Weaving Walk",
+          "location": "Chowk & Madanpura",
+          "notes": "Explore narrow winding alleys (Galis) and watch Banarasi silk handloom weavers at work."
+        },
+        {
+          "time": "evening",
+          "title": "Dashashwamedh Ghat Ganga Aarti",
+          "location": "Dashashwamedh Ghat",
+          "notes": "Secure a wooden boat seat by 5:30 PM for unobstructed views of the grand lamp ceremony."
+        }
+      ],
+      "foodRecommendation": ["Tamatar Chaat at Kashi Chat Bhandar", "Banarasi Paan"],
+      "estimatedDayCostINR": 6000
+    },
+    {
+      "dayNumber": 2,
+      "theme": "Dawn Boat Cruise & Sarnath Excursion",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Sunrise Rowing Boat Ride from Assi Ghat",
+          "location": "Assi Ghat to Manikarnika Ghat",
+          "notes": "Watch dawn sun rays illuminate ancient palaces while pilgrims offer morning prayers."
+        },
+        {
+          "time": "afternoon",
+          "title": "Sarnath Buddhist Excursion",
+          "location": "Sarnath (10 km from city)",
+          "notes": "Visit Dhamek Stupa, Ashoka Pillar ruins, and Sarnath Archaeological Museum."
+        },
+        {
+          "time": "evening",
+          "title": "Subah-e-Banaras at Assi Ghat & Music",
+          "location": "Assi Ghat",
+          "notes": "Listen to classical Indian sitar and shehnai musical recitals along the riverbanks."
+        }
+      ],
+      "foodRecommendation": ["Malaiyyo Milk Foam Dessert at Chaukhamba", "Kachori Jalebi"],
+      "estimatedDayCostINR": 6500
+    }
+  ],
+  "transportTips": [
+    "Use cycle-rickshaws or walk through narrow inner Galis; motorized vehicles are banned in old city streets.",
+    "Bargain fixed round-trip rates for morning rowing boat rides before stepping aboard."
+  ],
+  "stayRecommendations": [
+    {
+      "name": "BrijRama Palace Heritage Hotel",
+      "type": "Luxury Riverside Palace",
+      "priceRangeINR": "₹ 15,000 - ₹ 22,000 / night"
+    },
+    {
+      "name": "Stops Hostel Varanasi",
+      "type": "Budget Backpackers",
+      "priceRangeINR": "₹ 1,200 - ₹ 2,500 / night"
+    }
+  ],
+  "source": "cached"
+}

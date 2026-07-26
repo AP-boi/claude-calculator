@@ -1,0 +1,102 @@
+{
+  "destination": "Jaipur",
+  "bestTimeToVisit": "October to March (Cool winter weather)",
+  "totalBudgetINR": 24500,
+  "days": [
+    {
+      "dayNumber": 1,
+      "theme": "Pink City Heritage & Fortresses",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Amber Fort Hillside Exploration",
+          "location": "Amer, Jaipur",
+          "notes": "Ascend the cobblestone ramps to explore Sheesh Mahal mirror courtyard early before crowds."
+        },
+        {
+          "time": "afternoon",
+          "title": "Hawa Mahal & City Palace Tour",
+          "location": "Badi Choupad, Old City",
+          "notes": "Admire 953 Jharokha windows and view the royal textile armor collection inside City Palace."
+        },
+        {
+          "time": "evening",
+          "title": "Sunset at Nahargarh Fort",
+          "location": "Nahargarh Hill",
+          "notes": "Watch the sunset over the illuminated Pink City skyline from Padao open-air cafe."
+        }
+      ],
+      "foodRecommendation": ["Pyaaz Kachori at Rawat Misthan Bhandar", "Laal Maas at Handi"],
+      "estimatedDayCostINR": 8500
+    },
+    {
+      "dayNumber": 2,
+      "theme": "Astronomy, Stepwells & Artisans",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Jantar Mantar Astronomical Observatory",
+          "location": "Near City Palace",
+          "notes": "See the Samrat Yantra, world's largest stone sundial accurate to two seconds."
+        },
+        {
+          "time": "afternoon",
+          "title": "Panna Meena ka Kund Stepwell",
+          "location": "Amer Village",
+          "notes": "Photograph the geometric symmetrical staircases of this 16th-century stepwell."
+        },
+        {
+          "time": "evening",
+          "title": "Johari Bazaar Block-Print Shopping",
+          "location": "Johari Bazaar",
+          "notes": "Browse handmade Sanganeri block-print quilts, Kundan jewelry, and blue pottery."
+        }
+      ],
+      "foodRecommendation": ["Traditional Rajasthani Thali at Laxmi Mishthan Bhandar (LMB)", "Kulhad Lassi"],
+      "estimatedDayCostINR": 7800
+    },
+    {
+      "dayNumber": 3,
+      "theme": "Royal Gardens & Culinary Finale",
+      "activities": [
+        {
+          "time": "morning",
+          "title": "Albert Hall Museum & Ram Niwas Garden",
+          "location": "Adarsh Nagar",
+          "notes": "View Indo-Saracenic architecture housing Persian carpets and ancient Egyptian mummies."
+        },
+        {
+          "time": "afternoon",
+          "title": "Galtaji Monkey Temple Trek",
+          "location": "Khania-Balaji",
+          "notes": "Visit sacred natural water springs surrounded by Aravalli hills and rhesus macaque monkeys."
+        },
+        {
+          "time": "evening",
+          "title": "Chokhi Dhani Cultural Village Evening",
+          "location": "Tonk Road",
+          "notes": "Experience folk puppet shows, Kalbelia dance, and authentic Rajasthani dining."
+        }
+      ],
+      "foodRecommendation": ["Dal Baati Churma", "Ghevar at LMB"],
+      "estimatedDayCostINR": 8200
+    }
+  ],
+  "transportTips": [
+    "Pre-book auto-rickshaws or app cabs (Uber/Ola) for fixed daily city touring.",
+    "Purchase the Composite Entrance Pass at Amber Fort to save 50% on major monument entries."
+  ],
+  "stayRecommendations": [
+    {
+      "name": "Shahpura House Heritage Hotel",
+      "type": "Heritage Boutique",
+      "priceRangeINR": "₹ 6,000 - ₹ 9,000 / night"
+    },
+    {
+      "name": "Umaid Bhawan Heritage Home",
+      "type": "Mid-Range Heritage",
+      "priceRangeINR": "₹ 3,500 - ₹ 5,500 / night"
+    }
+  ],
+  "source": "cached"
+}
